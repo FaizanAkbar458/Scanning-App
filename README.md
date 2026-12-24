@@ -49,8 +49,12 @@ git push -u origin main
 
 ### Static Hosting Options
 
-- **Vercel / Netlify / Cloudflare Pages**: Connect your repository with build command `npm run build` and output directory `dist`. HTTPS is enabled automatically for live camera scanning.
-- **GitHub Pages**: Set `base: '/<your-repo>/'` in `vite.config.ts` if deploying under a subpath, then publish `dist/` via GitHub Actions.
+- **GitHub Pages (configured)**: This project is pre-configured with `base: '/Scanning-App/'` for production builds and includes `.github/workflows/deploy.yml`.
+  1. Push your repository to `main` on GitHub (`vibecoding458-arch/Scanning-App`).
+  2. Open **Settings → Pages** in your GitHub repository.
+  3. Under **Build and deployment → Source**, choose **GitHub Actions** (do **not** serve the raw repository root, or browsers will try to load `/src/main.tsx`).
+  4. Wait for the **Deploy QR Scanner Pro to GitHub Pages** workflow to finish, then open `https://vibecoding458-arch.github.io/Scanning-App/`.
+- **Vercel / Netlify / Cloudflare Pages**: Set `VITE_BASE_PATH=/` as a build environment variable, build command `npm run build`, and output directory `dist`. HTTPS is enabled automatically for live camera scanning.
 
 ## Future Android Packaging (Capacitor)
 
