@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3985FF" />
+      <stop offset="100%" stop-color="#1769FF" />
+    </linearGradient>
+    <linearGradient id="scanLine" x1="88" y1="256" x2="424" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <!-- Viewfinder corner brackets -->
+  <path d="M104 180V140C104 120.118 120.118 104 140 104H180" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M332 104H372C391.882 104 408 120.118 408 140V180" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M408 332V372C408 391.882 391.882 408 372 408H332" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M180 408H140C120.118 408 104 391.882 104 372V332" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- QR Finder Top-Left -->
+  <rect x="152" y="152" width="84" height="84" rx="16" stroke="#FFFFFF" stroke-width="20" />
+  <rect x="180" y="180" width="28" height="28" rx="6" fill="#FFFFFF" />
+  <!-- QR Finder Top-Right -->
+  <rect x="276" y="152" width="84" height="84" rx="16" stroke="#FFFFFF" stroke-width="20" />
+  <rect x="304" y="180" width="28" height="28" rx="6" fill="#FFFFFF" />
+  <!-- QR Finder Bottom-Left -->
+  <rect x="152" y="276" width="84" height="84" rx="16" stroke="#FFFFFF" stroke-width="20" />
+  <rect x="180" y="304" width="28" height="28" rx="6" fill="#FFFFFF" />
+  <!-- QR Data Modules Bottom-Right -->
+  <rect x="272" y="272" width="34" height="34" rx="8" fill="#FFFFFF" />
+  <rect x="322" y="272" width="34" height="34" rx="8" fill="#FFFFFF" />
+  <rect x="272" y="322" width="34" height="34" rx="8" fill="#FFFFFF" />
+  <rect x="322" y="322" width="34" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.7" />
+  <!-- Subtle horizontal scan beam -->
+  <rect x="88" y="248" width="336" height="16" rx="8" fill="url(#scanLine)" />
+</svg>

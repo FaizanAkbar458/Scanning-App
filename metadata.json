@@ -1,0 +1,6 @@
+{
+  "name": "QR Scanner Pro",
+  "description": "Fast, private, and professional QR code scanner supporting live camera scanning, image uploads, smart content recognition, safe URL inspection, and persistent local scan history.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
